@@ -2,9 +2,8 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=700&color=8B5CF6&size=32&center=true&vCenter=true&width=1000&lines=[=++Welcome+to+FS's+Profile!++=];[=++Bem-vindo+ao+Perfil+do+FS!++=])](https://git.io/typing-svg)
 
-<br>
-
-<img src=".github/workflows/duque%20github%20(1280%20x%20320%20px).gif" alt="Banner Duque" width="100%" />
+  
+<img src="banner.gif" alt="Banner Gusttavo FS" width="100%" />
 
 </div>
 
