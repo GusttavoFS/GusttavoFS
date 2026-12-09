@@ -59,7 +59,7 @@ Busco constantemente evoluir minhas habilidades técnicas, escrevendo código li
 <hr>
 
 
-<br clear="both"
+<br clear="both">
 
 <div align="center">
   <picture>
