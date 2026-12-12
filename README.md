@@ -55,6 +55,19 @@ Busco constantemente evoluir minhas habilidades técnicas, escrevendo código li
 
 <hr>
 
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=GusttavoFS&show_icons=true&theme=tokyonight&hide_border=true&title_color=8B5CF6&icon_color=8B5CF6&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GusttavoFS&layout=compact&theme=tokyonight&hide_border=true&title_color=8B5CF6&bg_color=0D1117" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=GusttavoFS&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6" alt="GitHub Streak" />
+</div>
+
+<hr>
+
 ### 🌐 Conecte-se comigo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-fs63)
@@ -76,5 +89,5 @@ Busco constantemente evoluir minhas habilidades técnicas, escrevendo código li
 <hr>
 
 <p align="center">
-  <i>"1% MELHOR."</i>
+  <i>" 1% MELHOR."</i>
 </p>
