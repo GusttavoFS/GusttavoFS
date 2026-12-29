@@ -22,9 +22,10 @@ Busco constantemente evoluir minhas habilidades técnicas, escrevendo código li
 
 <hr>
 
-### 🚀 Projeto em Destaque
+### 🚀 Projetos em Destaque
 
 - **[Vértice — Carteira de Investimentos](https://engenharia-de-software-2026-2.vercel.app/)**: Aplicação web *Full-Stack* para gestão de ativos financeiros com cotações em tempo real (Next.js, TypeScript, PostgreSQL/Supabase, testes automatizados e deploy contínuo na Vercel).
+- **[Booking App — Sistema de Agendamento](https://booking-web-xi.vercel.app/)**: Plataforma *Full-Stack* de agendamento em tempo real com perfis de cliente e prestador, controle de disponibilidade semanal e bloqueio de conflitos ([Repositório Front-end](https://github.com/GusttavoFS/booking-web) • [Repositório API](https://github.com/GusttavoFS/Booking-api) • [Swagger Docs](https://booking-api-tg2v.onrender.com/docs) — Next.js, Tailwind CSS, Node.js, Fastify, Prisma ORM, PostgreSQL/Neon, JWT, CI/CD com GitHub Actions, deploy no Render e Vercel).
 
 <hr>
 
@@ -42,7 +43,10 @@ Busco constantemente evoluir minhas habilidades técnicas, escrevendo código li
 **Web, Backend & Banco de Dados**  
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
@@ -52,6 +56,7 @@ Busco constantemente evoluir minhas habilidades técnicas, escrevendo código li
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 <hr>
 
